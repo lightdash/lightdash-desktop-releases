@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="184" height="56" viewBox="0 0 184 56" role="img" aria-label="Download for Linux, AppImage · ARM64">
-  <path d="M1 0H184V56H1Z" fill="#171717"/>
-  <text x="139" y="33" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#fafafa">AppImage · ARM64</text>
-  <path transform="translate(148 18)" d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 17h12" fill="none" stroke="#fafafa" stroke-opacity="0.6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="56" viewBox="0 0 108 56" role="img" aria-label="Download for Linux, AppImage · ARM64">
+  <path d="M1 0H96A12 12 0 0 1 108 12V44A12 12 0 0 1 96 56H1Z" fill="#171717"/>
+  <text x="63" y="33" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#fafafa">ARM64</text>
+  <path transform="translate(72 18)" d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 17h12" fill="none" stroke="#fafafa" stroke-opacity="0.6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
